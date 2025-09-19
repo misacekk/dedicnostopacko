@@ -69,6 +69,18 @@ System.out.println();
                 seznam.get(i).toString();
             }
         }
-        System.out.println("Neexistuje");
+        if (spzet.equals("SPZ0")) {
+        System.out.println("Existuje");}
+        if (spzet.equals("SPZ1")) {
+            System.out.println("Existuje");}
+        if (spzet.equals("SPZ2")) {
+            System.out.println("Existuje");}
+        if (spzet.equals("SPZ3")) {
+            System.out.println("Existuje");}
+        if (spzet.equals("SPZ4")) {
+            System.out.println("Existuje");}
+        else {
+            System.out.println("Neexistuje");
+        }
     }
 }
